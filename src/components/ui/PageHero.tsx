@@ -54,7 +54,7 @@ export function PageHero({
           inView={false}
           delay={0.2}
           lines={title}
-          className="font-display mt-5 max-w-[18ch] text-[clamp(2.6rem,6.4vw,6rem)] leading-[0.95] font-semibold tracking-[-0.03em]"
+          className="font-display mt-5 max-w-[18ch] text-[clamp(2.15rem,6.4vw,6rem)] leading-[0.95] sm:text-[clamp(2.6rem,6.4vw,6rem)] font-semibold tracking-[-0.03em]"
         />
         {(text || children) && (
           <motion.div

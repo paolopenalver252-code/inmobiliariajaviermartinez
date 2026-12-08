@@ -271,7 +271,7 @@ export function MortgageCalculator() {
             ].map(([k, v]) => (
               <div key={k} className="flex items-baseline justify-between gap-4 py-3">
                 <dt className="text-ink-2">{k}</dt>
-                <dd className="num font-semibold text-ink">{v}</dd>
+                <dd className="num shrink-0 font-semibold whitespace-nowrap text-ink">{v}</dd>
               </div>
             ))}
           </dl>

@@ -241,7 +241,7 @@ function PropertyView({ p }: { p: Property }) {
                   {p.documentation.map((d) => (
                     <div key={d.label} className="flex justify-between gap-6 py-3">
                       <dt>{translateFeature(d.label, lang)}</dt>
-                      <dd className="text-right font-medium text-muted">{translateFeature(d.value, lang)}</dd>
+                      <dd className="shrink-0 text-right font-medium whitespace-nowrap text-muted">{translateFeature(d.value, lang)}</dd>
                     </div>
                   ))}
                 </dl>

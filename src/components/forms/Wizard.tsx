@@ -173,13 +173,15 @@ export function WizardShell({
             {isSummary ? summaryTitle : stepOf(step + 1, count)}
           </p>
         </div>
-        <ol className="mt-6 grid gap-2" style={{ gridTemplateColumns: `repeat(${count}, minmax(0, 1fr))` }} aria-label={title}>
+        {/* En móvil no caben todos los nombres: solo se ve el del paso actual, que ocupa el hueco libre;
+            los demás quedan como número (con su nombre para lectores de pantalla) */}
+        <ol className="mt-6 flex gap-3 sm:grid sm:gap-2" style={{ gridTemplateColumns: `repeat(${count}, minmax(0, 1fr))` }} aria-label={title}>
           {steps.map((label, i) => {
             const done = i < step;
             const current = i === step;
             const reachable = i <= w.maxStep && !current;
             return (
-              <li key={label} className="min-w-0">
+              <li key={label} className={`min-w-0 ${current ? 'flex-1' : 'shrink-0'}`}>
                 <button
                   type="button"
                   disabled={!reachable}
@@ -188,7 +190,7 @@ export function WizardShell({
                   aria-label={`${i + 1}. ${label}`}
                   className="group flex w-full min-w-0 flex-col items-start gap-2 pb-4 text-left disabled:cursor-default"
                 >
-                  <span className="flex min-w-0 items-center gap-2.5">
+                  <span className="flex max-w-full min-w-0 items-center gap-2.5">
                     <span
                       className={`grid size-7 shrink-0 place-items-center rounded-[2px] text-[0.78rem] font-semibold transition-colors duration-300 ${
                         done || isSummary ? 'bg-ink text-white' : current ? 'bg-brand text-white' : 'border border-line text-muted'
@@ -198,7 +200,7 @@ export function WizardShell({
                     </span>
                     <span
                       className={`truncate text-[0.85rem] font-semibold ${current ? 'text-ink' : 'text-muted'} ${reachable ? 'group-hover:text-brand' : ''} ${
-                        count > 3 && !current ? 'max-sm:sr-only' : ''
+                        !current ? 'max-sm:sr-only' : ''
                       }`}
                     >
                       {label}

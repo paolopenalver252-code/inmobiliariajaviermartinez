@@ -34,7 +34,11 @@ export default function ServicesPage() {
       />
 
       {/* Índice */}
-      <nav aria-label={t.servicesPage.index} className="border-b border-line bg-white">
+      {/* En móvil el índice se desliza en horizontal: el degradado indica que hay más a la derecha */}
+      <nav
+        aria-label={t.servicesPage.index}
+        className="relative border-b border-line bg-white after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-12 after:bg-gradient-to-l after:from-white after:to-transparent lg:after:hidden"
+      >
         <ol className="container-x no-scrollbar flex gap-8 overflow-x-auto py-5">
           {services.map((s) => (
             <li key={s.id} className="shrink-0">
