@@ -34,7 +34,8 @@ function Chapter({ c, i, onActive }: { c: AboutChapter; i: number; onActive: (i:
   const body = pick(c.body);
   return (
     <article ref={ref} id={c.id} aria-labelledby={`${c.id}-t`} className="scroll-mt-28 border-t border-line py-16 first:border-t-0 lg:flex lg:min-h-[88svh] lg:flex-col lg:justify-center lg:py-24">
-      <RevealImage src={c.photo} alt="Javier Marín Juez" className="mb-10 aspect-[4/5] w-2/3 max-w-xs lg:hidden" />
+      {/* En móvil la primera foto ya está en la cabecera: se omite para no repetirla; el resto, centradas y apaisadas */}
+      {i > 0 && <RevealImage src={c.photo} alt="Javier Marín Juez" className="mx-auto mb-10 aspect-[4/3] w-full max-w-md lg:hidden" imgClassName="object-[50%_20%]" />}
       <Reveal>
         <h2 id={`${c.id}-t`} className="font-display font-semibold leading-[1.02] tracking-[-0.02em] text-[clamp(2.1rem,4vw,3.4rem)]">
           {pick(c.title)}
@@ -159,7 +160,22 @@ export default function AboutPage() {
         <p className="mt-4 max-w-md text-[0.85rem] text-muted lg:ml-auto">{t.aboutPage.licence}</p>
       </PlainHeader>
       <div className="container-x pt-10">
-        <RevealImage src="/images/marca/javier-banner.webp" alt="Javier Marín Juez" parallax={5} className="aspect-[4/3] w-full sm:aspect-[21/8]" imgClassName="object-[68%_30%]" loading="eager" />
+        <div className="relative">
+          <RevealImage src="/images/marca/javier-banner.webp" alt="Javier Marín Juez" parallax={5} className="aspect-[4/3] w-full sm:aspect-[21/8]" imgClassName="object-[72%_22%]" loading="eager" />
+          {/* Sello con datos verificados de la web original */}
+          <div className="absolute bottom-3 left-3 max-w-[12.5rem] rounded-[3px] bg-white px-3.5 py-2.5 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.45)] sm:bottom-5 sm:left-5 sm:max-w-[15rem] sm:px-5 sm:py-4">
+            <p className="font-display text-[1.25rem] leading-none font-semibold tracking-[-0.02em] text-brand sm:text-[1.7rem]">{t.owners.since}</p>
+            <p className="mt-1 text-[0.74rem] leading-snug text-ink-2/80 sm:text-[0.8rem]">{t.owners.sinceText}</p>
+          </div>
+        </div>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <ButtonLink to="/contacto" size="lg" arrow className="max-sm:w-full">
+            {t.contact.formTitle}
+          </ButtonLink>
+          <a href={company.phoneHref} className="inline-flex h-14 items-center justify-center gap-2.5 rounded-[3px] border border-ink/20 px-7 text-[0.98rem] font-semibold hover:border-ink max-sm:w-full">
+            {company.phone}
+          </a>
+        </div>
       </div>
 
       <Chapters />
