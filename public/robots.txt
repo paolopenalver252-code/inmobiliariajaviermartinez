@@ -1,0 +1,3 @@
+# Demo privada: no indexar hasta contar con autorización para su publicación.
+User-agent: *
+Disallow: /

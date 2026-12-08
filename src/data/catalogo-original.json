@@ -1,0 +1,2222 @@
+[
+ {
+  "ref": "123-jm-VE",
+  "folder": "123-jm-ve",
+  "slug": "piso-venta-caceres-avenida-de-alemania-123-jm-ve",
+  "operation": "venta",
+  "status": "disponible",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Avenida de Alemania",
+  "street": "Avenida de Alemania",
+  "price": 290000,
+  "area": 110,
+  "usableArea": 95,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 1,
+  "buildingFloors": null,
+  "condition": "Nuevo",
+  "age": "2025",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": true,
+   "garage": false,
+   "terrace": false,
+   "balcony": false,
+   "storage": false,
+   "exterior": true,
+   "furnished": true,
+   "airConditioning": true,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "110 m² Construidos",
+    "95 m² Útiles",
+    "2 Dormitorios",
+    "2 Baños",
+    "Nuevo",
+    "Exterior",
+    "Planta 1",
+    "3 Armarios",
+    "Cocina con electrodomésticos",
+    "Amueblado",
+    "2025",
+    "Suelo de tarima"
+   ],
+   "building": [
+    "Ascensor"
+   ],
+   "extras": [
+    "Calefacción individual",
+    "Aire acondicionado split",
+    "Agua caliente individual",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "calificado",
+   "consumption": {
+    "letter": "A",
+    "value": 23.34
+   },
+   "emissions": {
+    "letter": "A",
+    "value": 4.09
+   }
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 32480,
+   "appraisal": 600
+  },
+  "description": [
+   "He pensado en no poner ni comentarios a esta vivienda ¡¡¡¡¡¡¡",
+   "Qué decir de una vivienda a ESTRENAR, que además la han amueblado con un gusto exquisito, que se ha cuidado hasta el último detalle, que está a cinco minutos andando del centro de Cáceres, frente a un parque supertranquilo donde sentarte a disfrutar de tu tiempo libre, ...",
+   "Pero claro, si no escribía nada ... parecería que esta vivienda no merece mi atención :) Así que os diré que se ha optado por dejar dos dormitorios amplios (especialmente el de matrimonio o principal que cuenta con un bonito vestidor), un salón superacogedor y con una decoración pensada para gustar a todos los públicos, dos baños completos y con un tamaño exagerado, y por supuesto, la cocina. La cocina merece mención aparte. Qué cosa más maravillosa para los que nos gusta cocinar y al mismo tiempo charlar con pareja, amigos,... o bailar mientras cocinas :)",
+   "Cómo veis esta vivienda me tiene enganchado.",
+   "Esta vivienda es para disfrutarla, para sentirla, para acariciarla, , ... y por supuesto, para cuidarla. Os recuerdo e insisto que todo el mobiliario de la vivienda es nuevo, a estrenar: sofá, sillas, mesas, camas, armarios,...Y el mobiliario se entrega con la vivienda.",
+   "No voy a poner muchas fotos para no romper la magia. Sólo os pondré pinceladas para que entendáis mis comentarios. Vídeos tengo hechos pero ya sabéis que no me gusta subirlos. Quien los quiera que me los pida. Nos vemos pronto, seguro¡¡¡¡"
+  ],
+  "featuredOrder": 8,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "129",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-AVENIDA-DE-ALEMANIA-129",
+  "coords": {
+   "lat": 39.4644618,
+   "lng": -6.3819452
+  }
+ },
+ {
+  "ref": "133-jm",
+  "folder": "133-jm",
+  "slug": "piso-venta-caceres-rio-tinto-133-jm",
+  "operation": "venta",
+  "status": "disponible",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Río Tinto",
+  "street": null,
+  "price": 124000,
+  "area": 81,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": 25,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 1,
+  "buildingFloors": 4,
+  "condition": "Buen estado",
+  "age": "Entre 15 y 20 años",
+  "communityFees": 48,
+  "ibi": 280,
+  "flags": {
+   "elevator": true,
+   "garage": true,
+   "terrace": false,
+   "balcony": false,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": false,
+   "heating": false
+  },
+  "features": {
+   "property": [
+    "81 m² Construidos",
+    "3 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Libre",
+    "Exterior",
+    "Planta 1",
+    "Cocina amueblada",
+    "Entre 15 y 20 años",
+    "Suelo de gres"
+   ],
+   "building": [
+    "4 Plantas del edificio",
+    "Ascensor",
+    "Gastos de comunidad/mes de 48 €",
+    "Acceso adaptado movilidad reducida",
+    "Ibi: 280 €"
+   ],
+   "extras": [
+    "1 Garajes",
+    "Garaje incluido",
+    "25 m² De garaje",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "calificado",
+   "consumption": {
+    "letter": "G",
+    "value": null
+   },
+   "emissions": {
+    "letter": "G",
+    "value": null
+   }
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 9920,
+   "appraisal": 600
+  },
+  "description": [
+   "NO PUEDO ENTENDER CÓMO ESTE PISO NO SE HA VENDIDO YA ¡¡¡¡",
+   "La gente se queja de que la vivienda está cara, que no hay quien pueda comprarse un piso en Cáceres. Los alquileres están por las nubes. De media unos 700 euros. Y a nadie se le ocurre comprarse un piso como éste?",
+   "No lo penséis ..... o no lo pienses más .... y llámame. Acertarás. ¿ Si o no?",
+   "PD: ya sabéis que las fotos son hechas por mi, con el móvil. Sin ´efectos especiales´. Hechas el viernes pasado al mediodía, con un poco de sol que salió en un día lluvioso y nublado."
+  ],
+  "featuredOrder": 5,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "133",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-RIO-TINTO-133",
+  "coords": {
+   "lat": 39.4450421,
+   "lng": -6.3925259
+  }
+ },
+ {
+  "ref": "135-jm",
+  "folder": "135-jm",
+  "slug": "casa-venta-brozas-centro-135-jm",
+  "operation": "venta",
+  "status": "vendido",
+  "isNew": false,
+  "type": "Casa",
+  "province": "Cáceres",
+  "municipality": "Brozas",
+  "zone": "Centro",
+  "street": "Calle Constitución, 42",
+  "price": 80000,
+  "area": 255,
+  "usableArea": null,
+  "plotArea": 118,
+  "gardenArea": null,
+  "terraceArea": 20,
+  "garageArea": null,
+  "bedrooms": 4,
+  "bathrooms": 1,
+  "toilets": null,
+  "floor": null,
+  "buildingFloors": 3,
+  "condition": "Para reformar",
+  "age": "Más de 30 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": false,
+   "garage": false,
+   "terrace": true,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": false,
+   "heating": false
+  },
+  "features": {
+   "property": [
+    "255 m² Construidos",
+    "118 m² Metros de parcela",
+    "4 Dormitorios",
+    "1 Baños",
+    "Para reformar",
+    "Libre",
+    "Exterior",
+    "1 Terraza(s)",
+    "20 m² De terraza",
+    "Cocina sin amueblar",
+    "Orientación este - oeste",
+    "Más de 30 años",
+    "Balcón"
+   ],
+   "building": [
+    "3 Plantas del edificio"
+   ],
+   "extras": []
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 6400,
+   "appraisal": 600
+  },
+  "description": [
+   "Hoy viajamos en la Historia. Atravesamos una puerta que nos conduce a otra época. Según Catastro esta vivienda es de 1900. Ya son años para una persona, pero no para una casa. La de historias que nos podría contar esta casa. Algunas me han contado a mí pero no es este el sitio para ´chismes´.",
+   "Una casa con porte, con prestancia, con solera. Una casa que dice ´aquí estoy yo´. En cuanto la vi por fuera sabía que me iba a gustar trabajar para venderla. No es fácil vender este tipo de casas. No es fácil en los días que corren. Hoy solo queremos lo ´nuevo´, lo instantáneo. Aquí hay que mirar más allá. Las posibilidades. Coger la esencia de la casa, su alma, y con poco que toques conseguir tu casa deseada, añorada, soñada.",
+   "La casa cuenta con 85 metros por planta. Tres plantas en total. La última, la más nueva, totalmente diáfana. Se renovó cuando se construyó todo el tejado nuevo de la casa. Momento en el que también se reformó el baño y parte del patio. El patio es uno de sus puntos fuertes también. No es grande. No es pequeño. Es justo para lo que es: disfrutar del sol de mañana tomando un buen desayuno, un aperitivo a media mañana o una cena viendo ese cielo estrellado de esta comarca del oeste cacereño tan desconocida todavía para muchos.",
+   "No voy a hablar de la ubicación de la casa dentro de lo que es el pueblo de Brozas. Los que se interesen por la casa ya sabrán que estamos en una de las mejores zonas del pueblo. De hecho, algo que me sorprendió gratamente cuando fui a ver la casa, fue ´la vida´ que había alrededor. Parecía que alguien había dicho ´acción´ y que todo el pueblo empezó a moverse para que yo sintiera que el día había comenzado con alegría.",
+   "Los que ya me conocéis profesionalmente sabéis que no tardo mucho en vender una propiedad. Y no pienso que esta casa vaya a ser una excepción. Me suena el teléfono. Será alguien que ya ha visto el cartel en la casa?"
+  ],
+  "featuredOrder": 3,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "135",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Casa-Brozas-CENTRO-135",
+  "coords": null
+ },
+ {
+  "ref": "139-jm",
+  "folder": "139-jm",
+  "slug": "piso-venta-caceres-el-peru-139-jm",
+  "operation": "venta",
+  "status": "vendido",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "El Perú",
+  "street": "Calle Lima",
+  "price": 190000,
+  "area": 93,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 2,
+  "buildingFloors": null,
+  "condition": "Buen estado",
+  "age": "Más de 30 años",
+  "communityFees": 90,
+  "ibi": 170,
+  "flags": {
+   "elevator": true,
+   "garage": true,
+   "terrace": false,
+   "balcony": false,
+   "storage": true,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": true,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "93 m² Construidos",
+    "3 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Libre",
+    "Exterior",
+    "Planta 2",
+    "Cocina amueblada",
+    "Más de 30 años"
+   ],
+   "building": [
+    "Ascensor",
+    "Gastos de comunidad/mes de 90 €",
+    "Acceso adaptado movilidad reducida",
+    "Ibi: 170 €"
+   ],
+   "extras": [
+    "1 Garajes",
+    "Garaje incluido",
+    "Trastero",
+    "Calefacción individual",
+    "Energía calefacción gas natural",
+    "Aire acondicionado split",
+    "Agua caliente individual",
+    "Energía agua gas natural",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 15200,
+   "appraisal": 600
+  },
+  "description": [
+   "Sé que al publicar este anuncio voy a tener unos días moviditos.",
+   "3 Dormitorios, dos baños, cocina, salón, garaje, trastero,... para entrar a vivir. Split nuevos en todas las estancias, calefacción individual, todo exterior, fachada con SATE recién puesto y TODAS LAS VENTANAS también cambiadas hace unos meses.",
+   "Qué? a que estáis de acuerdo en que tendré unos día moviditos.",
+   "Si conocéis a alguien, sea una familia, un proyecto de familia, un/@ single, un boomer, un ... aconsejarle que me llame para visitar esta vivienda. Le estaréis haciendo un favor a ellos (vale, y a mí también) y os lo agradecerán eternamente (vale, yo también).",
+   "Cualquier duda, me llamáis. Como siempre será un placer poder enseñaros esta vivienda y conoceros para poder ayudaros en la búsqueda de vuestra vivienda. Nos vemos pronto.",
+   "PD: Acabo de leer el anuncio y viendo las fotos me he dado cuenta que no he mencionado la LUZ que tiene el piso. Por favor, qué error. Y que está frente a una zona verde que le da una sensación de libertad, de frescura, que también hay que valorar. Ya, me callo."
+  ],
+  "featuredOrder": 0,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "139",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-El-Perú-139",
+  "coords": {
+   "lat": 39.4666101,
+   "lng": -6.3837018
+  }
+ },
+ {
+  "ref": "141-jm",
+  "folder": "141-jm",
+  "slug": "piso-venta-caceres-moctezuma-141-jm",
+  "operation": "venta",
+  "status": "reservado",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Moctezuma",
+  "street": "Calle Cuahutemoc",
+  "price": 186000,
+  "area": 94,
+  "usableArea": 87,
+  "plotArea": 1485,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 4,
+  "buildingFloors": null,
+  "condition": "Buen estado",
+  "age": "1985",
+  "communityFees": 50,
+  "ibi": 240,
+  "flags": {
+   "elevator": true,
+   "garage": true,
+   "terrace": false,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": true,
+   "heating": false
+  },
+  "features": {
+   "property": [
+    "94 m² Construidos",
+    "87 m² Útiles",
+    "1485 m² Metros de parcela",
+    "4 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Libre",
+    "Exterior",
+    "Planta 4",
+    "2 Armarios",
+    "Cocina amueblada",
+    "1985",
+    "Suelo de gres",
+    "Balcón"
+   ],
+   "building": [
+    "Ascensor",
+    "Gastos de comunidad/mes de 50 €",
+    "Acceso adaptado movilidad reducida",
+    "Ibi: 240 €"
+   ],
+   "extras": [
+    "1 Garajes",
+    "Garaje incluido",
+    "Aire acondicionado split",
+    "Agua caliente individual",
+    "Energía agua gas natural",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 14880,
+   "appraisal": 600
+  },
+  "description": [
+   "El mercado inmobiliario es una locura. Hay muchos compradores y pocas viviendas a la venta al menos que estén en precio. En precio de mercado. Este concepto significa que puedas comprar una vivienda a un precio razonable. Lo explico para los que no sois ´profesionales inmobiliarios´. A veces hablamos como si todos tuviéramos que saber de todo.",
+   "Por ello, cuando unos propietarios me llaman para decirme que quieren vender una vivienda, que quieren que les asesore sobre la mejor forma de hacerlo, yo me siento feliz. Feliz, porque significa que habrá unos clientes compradores que sabrán aprovechar la ocasión, que sabrán que hay una vivienda en precio de mercado, que compraran a un precio razonable, que vendedor y comprador se sentirán satisfechos al salir de la Notaría.",
+   "Decir hoy, verano del 2026, que te has comprado un piso ´al principio de Isabel de Moctezuma´ con 4 dormitorios, 2 baños, enorme salón y una terraza donde caben una mesa y 4 sillas por 186.000 euros, parece razonable. Si además le incluimos el garaje en ese precio ... pues pasamos a decir que el precio es MUY razonable.",
+   "Para los que no sois de Cáceres (que sois un número importante de clientes) os diré que hablamos de un piso en un barrio con mucha personalidad dentro de la ciudad. Barrio de Moctezuma, donde hay todo tipo de servicios (supermercados, bancos, farmacia, centro de salud, paradas de autobús a la Universidad y al hospital), hay mucha vida de barrio y está a un minuto andando del Paseo de Cánovas, que es el centro neurálgico de la Ciudad de Cáceres. Ya sabéis, lo que me pedís siempre: estar en el centro pero sin los inconvenientes de vivir en el Centro.",
+   "Busco una familia que esté pensando en comprar su primera vivienda, que quiera dejar de pagar ese alquiler supercaro que paga todos los meses, y que sienta que ´está acertando en la compra de su piso´. Casi nada, eh? Pido mucho y por eso ofrezco mucho. Si o NO",
+   "PD: las fotos de este anuncio, como siempre están hechas con mi móvil. En esta ocasión las hice por la tarde, sobre las 20 horas, que es cuando el sol da en la fachada. Por cierto, no esperéis ver el piso como aparece, sin muebles. Los he quitado, los muebles, con IA para que lo veáis más presentable, más ordenado. El piso lo merece. Se merece que lo presente ´guapo´. Vamos, lo que hacéis vosotros con el TikTok :)"
+  ],
+  "featuredOrder": 7,
+  "images": [
+   [
+    903,
+    1600
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1448,
+    1086
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "141",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-MOCTEZUMA-141",
+  "coords": {
+   "lat": 39.4662746,
+   "lng": -6.3776619
+  }
+ },
+ {
+  "ref": "143-jm",
+  "folder": "143-jm",
+  "slug": "piso-venta-caceres-camino-llano-143-jm",
+  "operation": "venta",
+  "status": "reservado",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Camino Llano",
+  "street": "Calle Camino Llano",
+  "price": 190000,
+  "area": 95,
+  "usableArea": 80,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 2,
+  "buildingFloors": 3,
+  "condition": "Buen estado",
+  "age": "Entre 25 y 30 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": true,
+   "garage": true,
+   "terrace": false,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": true,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "95 m² Construidos",
+    "80 m² Útiles",
+    "3 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Libre",
+    "Exterior",
+    "Planta 2",
+    "Cocina amueblada",
+    "Entre 25 y 30 años",
+    "Suelo de mármol",
+    "Balcón"
+   ],
+   "building": [
+    "3 Plantas del edificio",
+    "Ascensor"
+   ],
+   "extras": [
+    "1 Garajes",
+    "Garaje incluido",
+    "Calefacción individual",
+    "Aire acondicionado split",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 15200,
+   "appraisal": 600
+  },
+  "description": [
+   "La primera foto impacta, eh¡¡¡ Os imagináis despertaros cada mañana, prepararse un café, asomarse por la venta y tener esas vistas. Impresionante. Te guste o no el arte, la arquitectura o los toros. Creo que nadie puede permanecer impasible ante tanta belleza, ante tanto orden. Me transmite paz, serenidad. Cuánto valen estas vistas?",
+   "Cuando algunos clientes me dicen eso de ´quiero vivir en el centro de Cáceres´, yo les pregunto en qué centro: el moderno o el histórico.",
+   "Con esta vivienda estamos a las puertas del casco histórico de Cáceres, casi nada.",
+   "Esta cocina me tiene encantado. No ya por las vistas, sino por su tamaño. A quien le guste cocinar lo entenderá. Luz y espacio. Cuánto valen estas dos cualidades?",
+   "3 Dormitorios, dos baños y un salón acompañan a esta hermosa cocina. Lo normal en un piso de 80 metros útiles. Los que se pisan.",
+   "Por zona, por lo bien conservada que esta la vivienda, por su distribución, por sus vistas, por tener garaje, calefacción,... me parece muy justificado su precio. Si o no? Dejaréis escapar otra oportunidad para tener vuestra vivienda? Cuántos pisos ´os han quitado ya´ por seguir con dudas, por esperar a ver si .... NO, esta vez es vuestra oportunidad,, es vuestro momento y yo os estoy esperando. ¿ a qué hora nos vemos?",
+   "PD: dos cosillas. Una como siempre es el tema de las fotos. Hechas con mi móvil al mediodía, sin retoques de ningún tipo. La otra deciros que el garaje se encuentra en otro edifico, a unos 25 metros en la misma calle Camino Llano."
+  ],
+  "featuredOrder": 1,
+  "images": [
+   [
+    1600,
+    949
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1086,
+    1448
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1448,
+    1086
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "143",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-CAMINO-LLANO-143",
+  "coords": {
+   "lat": 39.4724746,
+   "lng": -6.3729925
+  }
+ },
+ {
+  "ref": "144-jm",
+  "folder": "144-jm",
+  "slug": "casa-venta-casas-de-don-antonio-centro-144-jm",
+  "operation": "venta",
+  "status": "disponible",
+  "isNew": false,
+  "type": "Casa",
+  "province": "Cáceres",
+  "municipality": "Casas de Don Antonio",
+  "zone": "Centro",
+  "street": null,
+  "price": 52000,
+  "area": 222,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": 26,
+  "garageArea": 30,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": null,
+  "buildingFloors": null,
+  "condition": "Semi reformado",
+  "age": "Más de 30 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": false,
+   "garage": true,
+   "terrace": true,
+   "balcony": false,
+   "storage": false,
+   "exterior": false,
+   "furnished": false,
+   "airConditioning": false,
+   "heating": false
+  },
+  "features": {
+   "property": [
+    "222 m² Construidos",
+    "4 Dormitorios",
+    "2 Baños",
+    "Semi reformado",
+    "Libre",
+    "1 Terraza(s)",
+    "26 m² De terraza",
+    "Cocina amueblada",
+    "Más de 30 años"
+   ],
+   "building": [],
+   "extras": [
+    "1 Garajes",
+    "30 m² De garaje",
+    "Garaje cubierto"
+   ]
+  },
+  "energy": {
+   "status": "calificado",
+   "consumption": {
+    "letter": "F",
+    "value": null
+   },
+   "emissions": {
+    "letter": "F",
+    "value": null
+   }
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 4160,
+   "appraisal": 600
+  },
+  "description": [
+   "Dicen que el precio de la vivienda esta por las nubes. Dicen que cada vez es más difícil tener una vivienda propia. Dicen que hay que vivir de alquiler porque los jóvenes de ahora no podrán acceder a una vivienda en su vida.",
+   "Y por qué no dicen que hay otras posibilidades? Vivir en un entorno rural, volver a lo natural, a lo sencillo, a los buenos días cada mañana de gente que te conoce por tu nombre, al sonido del gallo cuando sale el sol, ... a tantas cosas buenas que no me caben aquí para escribirlas.",
+   "Tener tu propia CASA, en el centro del pueblo, con 4 dormitorios, dos baños, una terraza en la primera planta que tiene una luz y unas vistas que ya quisieran muchos de ´la capital´. Una cochera, un patio, una bodega,... todo esto es posible y además a menos de media hora de Cáceres.",
+   "Cuando fui el otro día a ver la casa, a eso de las 12 de la mañana, me gustó mucho la luz de la fachada. El sol llenaba de vida la casa, la luz entraba por esas grandes ventanas, y le daba un color anaranjado que parecía mágico.",
+   "Estoy seguro de que las primeras llamadas serán de potenciales clientes que viven fuera de Cáceres. Lo digo por experiencia. Las casas que he vendido este año y el año pasado en los pueblos cercanos a Cáceres, ha sido en el 100% de los casos así.",
+   "Veremos si me equivoco o no en esta ocasión."
+  ],
+  "featuredOrder": 6,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "144",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Casa-Casas-de-Don-Antonio-CENTRO-144",
+  "coords": {
+   "lat": 39.2362127,
+   "lng": -6.2903349
+  }
+ },
+ {
+  "ref": "145-jm",
+  "folder": "145-jm",
+  "slug": "piso-alquiler-caceres-urbanizacion-los-rosales-145-jm",
+  "operation": "alquiler",
+  "status": "disponible",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Urbanización Los Rosales",
+  "street": "Plaza Vicente Barbadillo",
+  "price": 650,
+  "area": 80,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 2,
+  "buildingFloors": null,
+  "condition": "Buen estado",
+  "age": "Más de 30 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": false,
+   "garage": false,
+   "terrace": false,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": true,
+   "airConditioning": true,
+   "heating": false
+  },
+  "features": {
+   "property": [
+    "80 m² Construidos",
+    "3 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Exterior",
+    "Planta 2",
+    "Cocina amueblada",
+    "Amueblado",
+    "Más de 30 años",
+    "Suelo de tarima",
+    "Balcón"
+   ],
+   "building": [],
+   "extras": [
+    "Aire acondicionado split"
+   ]
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": null,
+  "description": [
+   "Por precio es un piso atractivo, que atrae. Si además os digo que los propietarios han aprovechado el mes de octubre para reformar los baños y alguna cosa más, seguro que os parece más atractivo aún. Las fotos son el mejor testigo de lo que os digo. No hay nada de IA en ellas. Son fotos hechas con móvil y tal cual subidas.",
+   "Tres dormitorios, dos baños, amplio salón y con una buena terraza. Esto es lo que os ofrezco. A ver qué me ofrecéis vosotr@s."
+  ],
+  "featuredOrder": 2,
+  "images": [
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    900,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ]
+  ],
+  "sourceId": "145",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Alquiler-Piso-Cáceres-URBANIZACIÓN-LOS-ROSALES-145",
+  "coords": {
+   "lat": 39.484315,
+   "lng": -6.3658817
+  }
+ },
+ {
+  "ref": "146-jm",
+  "folder": "146-jm",
+  "slug": "piso-venta-caceres-centro-146-jm",
+  "operation": "venta",
+  "status": "disponible",
+  "isNew": true,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Centro",
+  "street": "Calle Alfonso IX",
+  "price": 160000,
+  "area": 118,
+  "usableArea": 95,
+  "plotArea": 784,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 3,
+  "buildingFloors": 5,
+  "condition": "Buen estado",
+  "age": "1974",
+  "communityFees": 120,
+  "ibi": 350,
+  "flags": {
+   "elevator": true,
+   "garage": false,
+   "terrace": false,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": false,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "118 m² Construidos",
+    "95 m² Útiles",
+    "784 m² Metros de parcela",
+    "4 Dormitorios",
+    "2 Baños",
+    "Buen estado",
+    "Libre",
+    "Exterior",
+    "Planta 3",
+    "Cocina amueblada",
+    "1974",
+    "Suelo de parquet",
+    "Balcón"
+   ],
+   "building": [
+    "5 Plantas del edificio",
+    "Ascensor",
+    "Gastos de comunidad/mes de 120 €",
+    "Ibi: 350 €"
+   ],
+   "extras": [
+    "Calefacción central",
+    "Agua caliente centralizada",
+    "Incluye agua",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "calificado",
+   "consumption": {
+    "letter": "F",
+    "value": null
+   },
+   "emissions": {
+    "letter": "F",
+    "value": null
+   }
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 12800,
+   "appraisal": 600
+  },
+  "description": [
+   "La actual situación de INESTABILIDAD en la que se encuentra el SECTOR INMOBILIARIO hace que podamos encontrar pisos como este a la venta hoy día. Es una suerte para los compradores, para los valientes que siguen pensando que comprar es la mejor opción.",
+   "Para los que quieren VIVIR en el CENTRO DE CÁCERES, en un piso con una DISTRIBUCIÓN maravillosa y práctica. Un salón grande, rectangular para poder crear dos ambientes diferenciados. Un balcón-terraza donde sentir el aire en la cara sin salir de casa. Dos baños ya reformados y modernos. Cuatro dormitorios que quizá alguno destines a vestidor o a despacho pues ya el tener más de un hijo suena a proeza, a locura.",
+   "Fijaros que son 95 metros cuadrado ÚTILES. Para los que sois de letras y os cuesta imaginar un espacio de 95 metros, os diré que es un piso amplio, con sensación de perderse, de que puedes no molestar ni que te molesten. Estoy hoy día es un LUJO. Un lujo con el precio al que están vendiendo algunos el metro cuadrado en Cáceres, que parece que estemos en Nueva York¡¡¡¡¡",
+   "Varias cosas antes de terminar. No tiene garaje y ya sé que os gustaría que lo tuviera. Algunos hay en venta a menos de 50 metros, y muchos hay en alquiler. No creo que sea determinante el que no lo tenga. Para eso esta en el mismo centro de Cáceres, para ir andando a todos los sitios :)",
+   "En cuanto al gasto de comunidad, deciros que incluye la calefacción y el calentar el agua de la ducha. Así que si hacéis cuentas ... la comunidad sale barata ¡¡¡",
+   "Y por último deciros que las fotos están hechas ,como siempre, con mi móvil y en esta ocasión en un día no con mucho sol, pues estos últimos días de Noviembre están siendo lluviosos y grises.",
+   "Me gustaría destacar lo silencioso que es el piso. He estado ya varias veces en él y os aseguro que no se escucha más que a los niños del colegio cuando están en el recreo. Y eso es maravilloso, los niños siempre traen alegría."
+  ],
+  "featuredOrder": null,
+  "images": [
+   [
+    896,
+    1195
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    1195,
+    896
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    896,
+    1195
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1200,
+    1600
+   ]
+  ],
+  "sourceId": "146",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-CENTRO-146",
+  "coords": {
+   "lat": 39.4752003,
+   "lng": -6.3749832
+  }
+ },
+ {
+  "ref": "55-jm",
+  "folder": "55-jm",
+  "slug": "piso-venta-caceres-centro-55-jm",
+  "operation": "venta",
+  "status": "vendido",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "Centro",
+  "street": "Calle Alfonso IX",
+  "price": 180000,
+  "area": 134,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": 2,
+  "buildingFloors": null,
+  "condition": "Estado de origen",
+  "age": "Más de 30 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": true,
+   "garage": true,
+   "terrace": false,
+   "balcony": true,
+   "storage": false,
+   "exterior": true,
+   "furnished": false,
+   "airConditioning": true,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "134 m² Construidos",
+    "4 Dormitorios",
+    "2 Baños",
+    "Estado de origen",
+    "Exterior",
+    "Planta 2",
+    "3 Armarios",
+    "Cocina semi amueblada",
+    "Más de 30 años",
+    "Balcón"
+   ],
+   "building": [
+    "Ascensor",
+    "Acceso adaptado movilidad reducida"
+   ],
+   "extras": [
+    "1 Garajes",
+    "Garaje incluido",
+    "Acepta animales",
+    "Calefacción individual",
+    "Aire acondicionado split",
+    "Alta suministros realizada"
+   ]
+  },
+  "energy": {
+   "status": "calificado",
+   "consumption": {
+    "letter": "E",
+    "value": null
+   },
+   "emissions": {
+    "letter": "E",
+    "value": null
+   }
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 14400,
+   "appraisal": 600
+  },
+  "description": [
+   "Para aquellos compradores que no quieren alejarse de las comodidades de vivir en el centro de la ciudad, de tener cerca un colegio para los peques, supermercado, panadería, frutería, carnicería y todas las ías que os podáis imaginar .... frente al piso. Con plaza de garaje, por supuesto, para que el coche no pase frío ni calor.",
+   "Una buena distribución y luminoso.",
+   "Todo lo demás, la imaginación de qué y cómo puede quedaros este piso, lo dejo de vuestra cuenta.",
+   "Céntrico, amplio, con luz, con garaje, ... es lo que buscáis.",
+   "Pd: no se me ha olvidado poner fotos. Ya sabéis que me gusta despertar vuestra curiosidad. Este piso es mejor verlo in situ. Ven a verlo. En los próximos días intentaré subir algún vídeo si veo que me queda bien grabado."
+  ],
+  "featuredOrder": 4,
+  "images": [
+   [
+    636,
+    900
+   ]
+  ],
+  "sourceId": "55",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-Centro-55",
+  "coords": {
+   "lat": 39.4751794,
+   "lng": -6.3749783
+  }
+ },
+ {
+  "ref": "64-jm",
+  "folder": "64-jm",
+  "slug": "casa-venta-alcuescar-centro-64-jm",
+  "operation": "venta",
+  "status": "disponible",
+  "isNew": false,
+  "type": "Casa",
+  "province": "Cáceres",
+  "municipality": "Alcuéscar",
+  "zone": "Centro",
+  "street": "Calle General Pacheco",
+  "price": 350000,
+  "area": 506,
+  "usableArea": 357,
+  "plotArea": 234,
+  "gardenArea": 30,
+  "terraceArea": 30,
+  "garageArea": null,
+  "bedrooms": 7,
+  "bathrooms": 7,
+  "toilets": 2,
+  "floor": null,
+  "buildingFloors": 3,
+  "condition": "Reformado",
+  "age": "Entre 5 y 10 años",
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": false,
+   "garage": false,
+   "terrace": true,
+   "balcony": false,
+   "storage": true,
+   "exterior": false,
+   "furnished": false,
+   "airConditioning": true,
+   "heating": true
+  },
+  "features": {
+   "property": [
+    "506 m² Construidos",
+    "357 m² Útiles",
+    "234 m² Metros de parcela",
+    "30 m² Metros de jardín",
+    "7 Dormitorios",
+    "7 Baños",
+    "2 Aseos",
+    "Reformado",
+    "1 Terraza(s)",
+    "30 m² De terraza",
+    "Cocina con electrodomésticos",
+    "Entre 5 y 10 años"
+   ],
+   "building": [
+    "3 Plantas del edificio"
+   ],
+   "extras": [
+    "Trastero",
+    "Acepta animales",
+    "Patio",
+    "Calefacción individual",
+    "Energía calefacción eléctrica",
+    "Aire acondicionado centralizado",
+    "Agua caliente individual"
+   ]
+  },
+  "energy": {
+   "status": "en-tramite"
+  },
+  "documentation": [
+   {
+    "label": "Inspección técnica del edificio (ite)",
+    "value": "Se desconoce"
+   },
+   {
+    "label": "Certificado de presencia o ausencia de amianto",
+    "value": "Se desconoce"
+   }
+  ],
+  "costs": {
+   "notary": 600,
+   "registry": 400,
+   "agency": 300,
+   "taxes": 28000,
+   "appraisal": 600
+  },
+  "description": [
+   "AHORA TAMBIÉN EN ALQUILER CON OPCIÓN A COMPRA.",
+   "Este encargo tiene algo de especial. Han contactado conmigo para que venda una propiedad singular. Se trata de una CASA RURAL. Pero no una casa rural cualquiera.",
+   "Nos situamos. Alcuéscar, pueblo situado a media hora de Cáceres y de Mérida. Con muy buena comunicación por la autovía A-5 y la A-66.",
+   "La casa es el resultado de un sueño de su actual dueño, Víctor. Su sueño fue comprar una casa en el centro del pueblo, reformarla respetando elementos constructivos existentes (bóvedas de ladrillo, dinteles de granito,...) y ofrecer una Casa Rural encantadora, acogedora, exclusiva,... y explotarla él en su jubilación. Pero los sueños, que son entes vivos, cambian. Y la vida de Víctor cambió el día que nació su hija. Un buen motivo para cambiar planes, no os parece.",
+   "Ahora ha decidido ceder su sueño a quien quiera ver un buen negocio. Comprar una Casa Rural, una empresa al fin y al cabo, más barata de lo que ha costado hacerla. Entre la compra de la casa antigua y el dinero invertido en la obra nueva, con el precio de venta no llega para cubrir gastos. Pero esta es la realidad del mercado inmobiliario. Víctor ha sabido ver que sí es momento para vender, y ha sabido entender todo lo que le he explicado a la hora de presentarle mi estudio de mercado, mi valoración de su propiedad.",
+   "Ahora solo tengo que encontrar a alguien que tenga sueños, alguien que se vea viviendo-trabajando en esta hermosa casa rural. 7 habitaciones con baño incorporado, salón comedor, cocina equipada, patio muy luminoso, zona de bar-bodega,... y mucho más que es mejor visitar.",
+   "Dispongo de todos los planos de ejecución de la obra nueva por si alguien los necesitara. Y aunque pondré muchas fotos,... seguro que me quedan algunas que os mandaré a quien me lo solicite.",
+   "Pero tened en cuenta que una casa como esta HAY QUE VISITARLA, hay que olerla, saborearla, sentirla,... ven a visitarla y te convencerás."
+  ],
+  "featuredOrder": null,
+  "images": [
+   [
+    1600,
+    1200
+   ],
+   [
+    1181,
+    886
+   ],
+   [
+    886,
+    1181
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    886,
+    1181
+   ],
+   [
+    1181,
+    886
+   ],
+   [
+    788,
+    1181
+   ]
+  ],
+  "sourceId": "64",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Casa-Alcuéscar-CENTRO-64",
+  "coords": {
+   "lat": 39.182592932501,
+   "lng": -6.2296664776571
+  }
+ },
+ {
+  "ref": "68-jm",
+  "folder": "68-jm",
+  "slug": "piso-venta-caceres-el-rodeo-68-jm",
+  "operation": "venta",
+  "status": "vendido",
+  "isNew": false,
+  "type": "Piso",
+  "province": "Cáceres",
+  "municipality": "Cáceres",
+  "zone": "El Rodeo",
+  "street": null,
+  "price": 220000,
+  "area": 150,
+  "usableArea": null,
+  "plotArea": null,
+  "gardenArea": null,
+  "terraceArea": null,
+  "garageArea": null,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "toilets": null,
+  "floor": null,
+  "buildingFloors": null,
+  "condition": null,
+  "age": null,
+  "communityFees": null,
+  "ibi": null,
+  "flags": {
+   "elevator": false,
+   "garage": false,
+   "terrace": false,
+   "balcony": false,
+   "storage": false,
+   "exterior": false,
+   "furnished": false,
+   "airConditioning": false,
+   "heating": false
+  },
+  "features": {
+   "property": [],
+   "building": [],
+   "extras": []
+  },
+  "energy": {
+   "status": "no-indicado"
+  },
+  "documentation": [],
+  "costs": null,
+  "description": [
+   "Os podría decir que es un piso de 4 dormitorios con armarios empotrados, con dos baños, con un gran salón, con una terraza-balcón maravillosa, ... pero no os diré nada de e…"
+  ],
+  "excerptOnly": true,
+  "featuredOrder": 9,
+  "images": [
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1200,
+    1600
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1600,
+    1200
+   ],
+   [
+    1413,
+    998
+   ],
+   [
+    1366,
+    967
+   ]
+  ],
+  "sourceId": "68",
+  "sourceUrl": "https://www.javiermarininmobiliaria.es/Venta-Piso-Cáceres-EL-RODEO-68",
+  "coords": {
+   "lat": 39.4658058,
+   "lng": -6.373245
+  }
+ }
+]

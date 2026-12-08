@@ -1,0 +1,246 @@
+/* Estilos del mapa alineados con la identidad de Javier Marín */
+.jm-map {
+  font-family: var(--font-sans);
+  background: var(--color-bone);
+  isolation: isolate;
+}
+.jm-map .leaflet-control-attribution {
+  font-size: 10px;
+  background: rgb(255 255 255 / 0.85);
+}
+.jm-map .leaflet-control-zoom {
+  border: 1px solid var(--color-line) !important;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: none !important;
+}
+.jm-map .leaflet-control-zoom a {
+  color: var(--color-ink);
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+}
+
+/* Marcador con precio */
+.jm-price-marker {
+  background: transparent;
+  border: 0;
+}
+.jm-price {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  transform: translate(-50%, -100%);
+  white-space: nowrap;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 3px;
+  background: white;
+  color: var(--color-ink);
+  font: 700 12.5px/1 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 8px -2px rgb(0 0 0 / 0.3);
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+.jm-price::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  transform: translateX(-50%) rotate(45deg);
+  z-index: -1;
+}
+.jm-price[data-status='reservado'] {
+  color: var(--color-muted);
+}
+.jm-price:hover,
+.jm-price.is-active {
+  background: var(--color-brand);
+  color: white;
+  transform: translate(-50%, -100%) scale(1.08);
+}
+.leaflet-marker-icon.is-front {
+  z-index: 10000 !important;
+}
+
+/* Agrupación */
+.jm-cluster {
+  background: transparent;
+}
+.jm-cluster div {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: white;
+  font: 700 13px/1 var(--font-sans);
+  box-shadow: 0 0 0 6px rgb(20 19 18 / 0.15);
+  transition: background-color 0.2s;
+}
+.jm-cluster.is-active div {
+  background: var(--color-brand);
+  box-shadow: 0 0 0 6px rgb(225 0 30 / 0.2);
+}
+
+/* Ventana emergente */
+.jm-popup .leaflet-popup-content-wrapper {
+  border-radius: 3px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.35);
+}
+.jm-popup .leaflet-popup-content {
+  margin: 0;
+  width: 260px !important;
+}
+.jm-popup a.leaflet-popup-close-button {
+  color: white;
+  background: rgb(0 0 0 / 0.45);
+  border-radius: 999px;
+  top: 8px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  font: 18px/26px var(--font-sans);
+}
+.jm-popup-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.jm-popup-card .body {
+  padding: 12px 14px 14px;
+}
+.jm-popup-card .price {
+  font: 600 20px/1 var(--font-display);
+  font-stretch: 88%;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+.jm-popup-card .place {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.jm-popup-card .specs {
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: var(--color-muted);
+}
+.jm-popup-card .badge {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 3px 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--color-bone);
+  color: var(--color-ink);
+}
+.jm-popup-card a.cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  height: 38px;
+  border-radius: 3px;
+  background: var(--color-brand);
+  color: white !important;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.jm-popup-card a.cta:hover {
+  background: var(--color-brand-600);
+}
+.jm-popup-card .approx {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--color-muted);
+}
+
+/* Teselas de OSM atenuadas para que destaquen los precios (solo estilo visual, sin alterar datos) */
+.jm-tiles {
+  filter: saturate(0.35) contrast(1.02) brightness(1.03);
+}
+
+/* Selector de zona del buscador: rótulo con zona y municipio */
+.jm-zone {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  transform: translate(-50%, -100%);
+  margin-top: -6px;
+  white-space: nowrap;
+  padding: 6px 10px 7px;
+  border-radius: 3px;
+  background: white;
+  color: var(--color-ink);
+  box-shadow: 0 2px 8px -2px rgb(0 0 0 / 0.3);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.jm-zone strong {
+  font: 700 12.5px/1.1 var(--font-sans);
+}
+.jm-zone small {
+  font: 500 11px/1.1 var(--font-sans);
+  color: var(--color-muted);
+  transition: color 0.2s;
+}
+.jm-zone::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  transform: translateX(-50%) rotate(45deg);
+  z-index: -1;
+}
+.jm-zone:hover {
+  background: var(--color-ink);
+  color: white;
+}
+.jm-zone:hover small {
+  color: rgb(255 255 255 / 0.7);
+}
+.jm-zone.is-active {
+  background: var(--color-brand);
+  color: white;
+}
+.jm-zone.is-active small {
+  color: rgb(255 255 255 / 0.8);
+}
+.leaflet-marker-icon:focus-visible .jm-zone {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+.jm-zone-tip {
+  border: 0;
+  border-radius: 3px;
+  padding: 7px 10px;
+  font: 500 12px/1.4 var(--font-sans);
+  color: var(--color-ink);
+  box-shadow: 0 6px 18px -8px rgb(0 0 0 / 0.4);
+}
+.jm-zone-tip strong {
+  font-weight: 700;
+}
