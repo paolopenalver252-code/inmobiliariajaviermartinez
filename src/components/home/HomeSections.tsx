@@ -182,7 +182,8 @@ export function OwnersCta() {
       <div className="container-x">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <RevealImage src="/images/inmuebles/64-jm/01-lg.webp" alt="Casa en venta en Alcuéscar, ref. 64-jm" className="aspect-[4/5] w-full" />
+            {/* En móvil y tableta, horizontal y más baja para no ocupar media pantalla; vertical en escritorio */}
+            <RevealImage src="/images/inmuebles/64-jm/01-lg.webp" alt="Casa en venta en Alcuéscar, ref. 64-jm" className="aspect-[3/2] w-full lg:aspect-[4/5]" />
             <p className="mt-3 text-[0.75rem] text-white/50">Ref. 64-jm · Alcuéscar</p>
           </div>
           <div className="lg:col-span-7">
@@ -229,6 +230,15 @@ export function OwnersCta() {
 /* Servicios (índice con imagen que cambia al pasar)                    */
 /* ------------------------------------------------------------------ */
 
+const serviceHref = (id: string) => (id === 'personal-shopper' ? '/personal-shopper' : `/servicios#${id}`);
+
+/**
+ * Foto de cada tarjeta de servicio en móvil: la miniatura (-sm) cuando existe.
+ * «Promoción» usa otra foto del mismo inmueble (ref. 64-jm) porque la suya ya aparece en la sección de propietarios
+ */
+const cardPhoto = (s: (typeof services)[number]) =>
+  s.id === 'promocion' ? '/images/inmuebles/64-jm/04-sm.webp' : s.photo?.replace(/-lg\.webp$/, '-sm.webp');
+
 export function ServicesTeaser() {
   const { t, pick } = useI18n();
   const [active, setActive] = useState(0);
@@ -246,8 +256,39 @@ export function ServicesTeaser() {
             </ButtonLink>
           }
         />
-        <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-16">
-          <div className="hidden lg:col-span-5 lg:block">
+        {/* Móvil y tableta: una tarjeta con foto por servicio y solo el título, para que no se acumule tanto texto */}
+        <ul className="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:hidden">
+          {services.map((s, i) => (
+            <li key={s.id} className={i === 0 ? 'col-span-2' : undefined}>
+              <Link
+                to={serviceHref(s.id)}
+                className="group flex h-full flex-col overflow-hidden rounded-[4px] bg-white ring-1 ring-ink/10 transition-shadow duration-300 hover:shadow-[0_8px_24px_-12px_rgb(0_0_0/0.25)]"
+              >
+                <span className={`relative block overflow-hidden bg-sand ${i === 0 ? 'h-40 sm:h-36' : 'h-28 sm:h-36'}`}>
+                  {/* Flecha sobre la foto: deja todo el ancho de la tarjeta para el título */}
+                  <span className="absolute right-2 top-2 z-10 grid size-7 place-items-center rounded-[3px] bg-white/95 text-brand shadow-sm" aria-hidden>
+                    <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+                  </span>
+                  {cardPhoto(s) && (
+                    <img
+                      src={cardPhoto(s)}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      className={`h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04] ${
+                        s.photo?.includes('javier-banner') ? 'object-[70%_30%]' : ''
+                      }`}
+                    />
+                  )}
+                </span>
+                <span className="flex-1 p-3.5 text-[0.95rem] leading-snug font-semibold transition-colors group-hover:text-brand">{pick(s.title)}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-12 hidden gap-16 lg:grid lg:grid-cols-12">
+          <div className="lg:col-span-5">
             <div className="sticky top-28 aspect-[4/5] overflow-hidden bg-sand">
               <AnimatePresence initial={false}>
                 <motion.img
@@ -268,7 +309,7 @@ export function ServicesTeaser() {
             {services.map((s, i) => (
               <li key={s.id} className="border-b border-ink/15">
                 <Link
-                  to={s.id === 'personal-shopper' ? '/personal-shopper' : `/servicios#${s.id}`}
+                  to={serviceHref(s.id)}
                   onMouseEnter={() => setActive(i)}
                   onFocus={() => setActive(i)}
                   className="group grid grid-cols-[1fr_auto] items-start gap-6 py-6 sm:py-7"
