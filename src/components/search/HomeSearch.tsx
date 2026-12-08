@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useMemo, useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useI18n } from '../../i18n/I18nProvider';
+import { useMediaQuery } from '../../lib/hooks';
 import { activeFilterCount, EMPTY_FILTERS, filtersToParams, searchProperties, updateFilter, type SearchFilters } from '../../lib/search';
 import { applyZone, filtersZoneKey, zoneLabel } from '../../lib/zones';
 import { activeProperties } from '../../services/catalog/repository';
@@ -14,16 +15,27 @@ import { ZonePicker } from './ZonePicker';
 /**
  * Buscador de la portada, integrado en el hero. La ubicación se elige en un mapa con los inmuebles
  * del catálogo; habitaciones, baños y el resto de criterios quedan en «Filtros avanzados».
+ * En móvil la fila principal solo lleva ubicación y tipo: el precio pasa también a «Filtros avanzados».
  * Al buscar dirige al catálogo filtrado con los parámetros en la URL.
  */
 export function HomeSearch({ className = '' }: { className?: string }) {
   const { t } = useI18n();
   const navigate = useNavigate();
+  const mobile = useMediaQuery('(max-width: 639px)');
   const [filters, setFilters] = useState<SearchFilters>({ ...EMPTY_FILTERS, operation: 'venta' });
   const [expanded, setExpanded] = useState(false);
   const [picking, setPicking] = useState(false);
   const count = useMemo(() => searchProperties(activeProperties(), filters).length, [filters]);
   const nActive = activeFilterCount(filters);
+  // Filtros activos que están dentro del panel avanzado (en móvil, también el precio)
+  const nAdvanced = activeFilterCount({
+    ...filters,
+    province: '',
+    municipality: '',
+    zone: '',
+    type: '',
+    ...(mobile ? {} : { priceMin: null, priceMax: null }),
+  });
   const place = zoneLabel(filtersZoneKey(filters));
 
   const submit = (e: FormEvent) => {
@@ -97,7 +109,7 @@ export function HomeSearch({ className = '' }: { className?: string }) {
           </span>
         </button>
         <TypeField variant="cell" filters={filters} onChange={setFilters} />
-        <PriceFields variant="cell" filters={filters} onChange={setFilters} />
+        {!mobile && <PriceFields variant="cell" filters={filters} onChange={setFilters} />}
         <button
           type="submit"
           className="group/btn col-span-2 inline-flex min-h-14 items-center justify-center gap-2.5 bg-brand px-7 text-[0.98rem] font-semibold text-white transition-colors duration-300 hover:bg-brand-600 sm:col-span-4 xl:col-span-1"
@@ -118,6 +130,12 @@ export function HomeSearch({ className = '' }: { className?: string }) {
         >
           <SlidersHorizontal className="size-4" />
           {expanded ? t.search.hideAdvanced : t.search.advanced}
+          {nAdvanced > 0 && (
+            <span className="num grid h-5 min-w-5 place-items-center rounded-[3px] bg-brand px-1 text-[0.72rem] font-semibold text-white">
+              <span className="sr-only">{t.search.active}: </span>
+              {nAdvanced}
+            </span>
+          )}
           <ChevronDown className={`size-4 transition-transform duration-300 ${expanded ? 'rotate-180' : ''}`} />
         </button>
         <ActiveChips filters={filters} onChange={setFilters} className="max-sm:hidden" />
@@ -148,7 +166,12 @@ export function HomeSearch({ className = '' }: { className?: string }) {
                 filters={filters}
                 onChange={setFilters}
                 columns="lg:grid-cols-3 xl:grid-cols-6"
-                before={<RoomsFields filters={filters} onChange={setFilters} />}
+                before={
+                  <>
+                    {mobile && <PriceFields filters={filters} onChange={setFilters} />}
+                    <RoomsFields filters={filters} onChange={setFilters} />
+                  </>
+                }
               />
             </div>
           </motion.div>

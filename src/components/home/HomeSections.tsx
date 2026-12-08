@@ -1,4 +1,4 @@
-import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, BadgeEuro, Camera, Check, FilePenLine, Handshake, Mail, MapPin, MapPinned, Megaphone, Phone } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -175,50 +175,107 @@ export function OwnerBenefits({ dark = false, className = '' }: { dark?: boolean
   );
 }
 
+/** Icono de cada ventaja, en el mismo orden que `t.owners.benefits` */
+const benefitIcons = [Handshake, MapPinned, Megaphone, Camera, FilePenLine];
+
+/**
+ * Propietarios en la portada: fondo blanco, foto con un sello de datos reales (desde 2000, nº de colegiado),
+ * llamada a vender con teléfono, ventajas en tarjetas con icono y la valoración gratuita en un bloque negro
+ * (la gratuidad está confirmada en la web original)
+ */
 export function OwnersCta() {
   const { t } = useI18n();
   return (
-    <section aria-labelledby="propietarios-titulo" className="bg-ink py-20 text-white sm:py-24 lg:py-28">
-      <div className="container-x">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+    <section aria-labelledby="propietarios-titulo" className="pb-20 sm:pb-24 lg:pb-28">
+      <div className="container-x border-t border-line pt-16 sm:pt-20 lg:pt-24">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            {/* En móvil y tableta, horizontal y más baja para no ocupar media pantalla; vertical en escritorio */}
-            <RevealImage src="/images/inmuebles/64-jm/01-lg.webp" alt="Casa en venta en Alcuéscar, ref. 64-jm" className="aspect-[3/2] w-full lg:aspect-[4/5]" />
-            <p className="mt-3 text-[0.75rem] text-white/50">Ref. 64-jm · Alcuéscar</p>
+            <div className="relative">
+              {/* En móvil y tableta, horizontal y más baja para no ocupar media pantalla; vertical en escritorio */}
+              <RevealImage src="/images/inmuebles/64-jm/01-lg.webp" alt="Casa en venta en Alcuéscar, ref. 64-jm" className="aspect-[3/2] w-full lg:aspect-[4/5]" />
+              <div className="absolute bottom-3 left-3 max-w-[12.5rem] rounded-[3px] bg-white px-3.5 py-2.5 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.45)] sm:bottom-5 sm:left-5 sm:max-w-[15rem] sm:px-5 sm:py-4">
+                <p className="font-display text-[1.25rem] leading-none font-semibold tracking-[-0.02em] text-brand sm:text-[1.7rem]">{t.owners.since}</p>
+                <p className="mt-1 text-[0.74rem] leading-snug text-ink-2/80 sm:mt-1.5 sm:text-[0.8rem]">{t.owners.sinceText}</p>
+                <p className="mt-2.5 border-t border-line pt-2 text-[0.72rem] font-medium text-muted max-sm:hidden">{t.contact.licence}</p>
+              </div>
+            </div>
+            <p className="mt-3 text-[0.75rem] text-muted">Ref. 64-jm · Alcuéscar</p>
           </div>
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="eyebrow text-white/55">{t.owners.eyebrow}</p>
+              <p className="eyebrow text-brand">{t.owners.eyebrow}</p>
               <h2 id="propietarios-titulo" className={`${h2} mt-3 max-w-[18ch]`}>
                 {t.owners.title}
               </h2>
-              <p className="mt-6 max-w-xl text-[1.04rem] leading-relaxed text-white/75">{t.owners.text}</p>
-            </Reveal>
-            <OwnerBenefits dark className="mt-10" />
-            <Reveal className="mt-9">
-              <ButtonLink to="/vender" size="lg" arrow>
-                {t.owners.cta}
-              </ButtonLink>
+              <p className="mt-6 max-w-xl text-[1.04rem] leading-relaxed text-ink-2/80">{t.owners.text}</p>
+              <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-5">
+                <ButtonLink to="/vender" size="lg" arrow className="max-sm:w-full">
+                  {t.owners.cta}
+                </ButtonLink>
+                <a href={company.phoneHref} className="group inline-flex items-center gap-3">
+                  <span className="grid size-12 place-items-center rounded-[3px] bg-bone text-brand transition-colors group-hover:bg-brand group-hover:text-white">
+                    <Phone className="size-5" />
+                  </span>
+                  <span className="leading-tight">
+                    <span className="block text-[0.78rem] text-muted">{t.owners.call}</span>
+                    <span className="num block text-[1.05rem] font-semibold group-hover:text-brand">{company.phone}</span>
+                  </span>
+                </a>
+              </div>
             </Reveal>
           </div>
         </div>
 
-        {/* Valoración: subbloque dentro de la misma sección de propietarios */}
-        <Reveal className="mt-16 grid gap-6 border-t border-white/15 pt-10 lg:mt-20 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5">
-            <p className="eyebrow text-white/55">{t.valuation.eyebrow}</p>
-            <h3 id="valoracion-titulo" className="font-display mt-3 text-[clamp(1.8rem,3vw,2.5rem)] leading-[1.02] font-semibold tracking-[-0.02em]">
-              {t.valuation.title}
-            </h3>
-          </div>
-          <div className="lg:col-span-7">
-            <p className="max-w-xl text-[1.02rem] leading-relaxed text-white/75">{t.valuation.subtitle}</p>
-            <p className="mt-3 text-[0.85rem] text-white/50">
-              {t.valuation.criteriaTitle}: {t.valuation.criteria.join(' · ').toLowerCase()}.
-            </p>
-            <ButtonLink to="/valoracion" size="lg" variant="light" arrow className="mt-7">
-              {t.valuation.cta}
-            </ButtonLink>
+        {/* Ventajas reales del servicio, en tarjetas: en fila en móvil, cuadrícula desde tableta */}
+        <ul aria-label={t.owners.benefitsLabel} className="mt-14 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:mt-16 lg:grid-cols-5">
+          {t.owners.benefits.map((b, i) => {
+            const Icon = benefitIcons[i] ?? Check;
+            return (
+              <Reveal
+                as="li"
+                key={b.title}
+                delay={i * 0.05}
+                className="flex gap-4 rounded-[3px] border border-line bg-bone p-4 sm:flex-col sm:gap-0 sm:p-6 sm:last:col-span-2 lg:last:col-span-1"
+              >
+                <span className="grid size-11 shrink-0 place-items-center rounded-[3px] bg-brand text-white">
+                  <Icon className="size-5" aria-hidden />
+                </span>
+                <div className="min-w-0">
+                  <h3 className="text-[1rem] leading-snug font-semibold sm:mt-5">{b.title}</h3>
+                  <p className="mt-1 text-[0.88rem] leading-relaxed text-ink-2/75 sm:mt-2">{b.text}</p>
+                </div>
+              </Reveal>
+            );
+          })}
+        </ul>
+
+        {/* Valoración gratuita: bloque negro dentro de la sección de propietarios */}
+        <Reveal className="mt-14 overflow-hidden rounded-[3px] bg-ink text-white lg:mt-20">
+          <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-16 lg:p-14">
+            <div className="lg:col-span-7">
+              <p className="inline-flex items-center gap-2 rounded-[3px] bg-brand px-3 py-1.5 text-[0.72rem] font-semibold tracking-[0.12em] uppercase">
+                <BadgeEuro className="size-4" aria-hidden />
+                {t.valuation.eyebrow}
+              </p>
+              <h3 id="valoracion-titulo" className="font-display mt-5 text-[clamp(1.9rem,3.4vw,2.8rem)] leading-[1.02] font-semibold tracking-[-0.02em]">
+                {t.valuation.title}
+              </h3>
+              <p className="mt-4 max-w-xl text-[1.02rem] leading-relaxed text-white/75">{t.valuation.subtitle}</p>
+            </div>
+            <div className="lg:col-span-5">
+              <p className="text-[0.78rem] font-semibold tracking-[0.1em] text-white/55 uppercase">{t.valuation.criteriaTitle}</p>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {t.valuation.criteria.map((c) => (
+                  <li key={c} className="inline-flex items-center gap-1.5 rounded-[3px] border border-white/15 px-3 py-1.5 text-[0.85rem] text-white/90">
+                    <Check className="size-3.5 text-brand" aria-hidden />
+                    {c}
+                  </li>
+                ))}
+              </ul>
+              <ButtonLink to="/valoracion" size="lg" arrow className="mt-7 max-sm:w-full">
+                {t.valuation.cta}
+              </ButtonLink>
+            </div>
           </div>
         </Reveal>
       </div>

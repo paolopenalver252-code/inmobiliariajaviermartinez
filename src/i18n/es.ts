@@ -304,6 +304,10 @@ export const es = {
     text: 'Vender bien empieza por conocer el valor real de mercado de tu casa y presentarla como merece. Javier se ocupa de todo el proceso, de la valoración a la firma ante notario.',
     cta: 'Quiero vender mi vivienda',
     ctaValuation: 'Solicitar valoración',
+    since: 'Desde 2000',
+    sinceText: 'en el mercado inmobiliario de Cáceres',
+    call: 'O llama a Javier',
+    benefitsLabel: 'Qué incluye vender con Javier',
     benefits: [
       { title: 'Asesoramiento personalizado', text: 'Trato directo con Javier, Agente de la Propiedad Inmobiliaria colegiado, durante todo el proceso.' },
       { title: 'Conocimiento del mercado local', text: 'Precio de venta basado en la zona, superficie, calidades, antigüedad y las últimas operaciones similares.' },

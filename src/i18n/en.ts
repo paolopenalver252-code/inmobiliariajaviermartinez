@@ -300,6 +300,10 @@ export const en: Dict = {
     text: 'Selling well starts with knowing your home’s real market value and presenting it properly. Javier handles the whole process, from the valuation to signing at the notary.',
     cta: 'I want to sell my home',
     ctaValuation: 'Request a valuation',
+    since: 'Since 2000',
+    sinceText: 'in the Cáceres property market',
+    call: 'Or call Javier',
+    benefitsLabel: 'What selling with Javier includes',
     benefits: [
       { title: 'Personal advice', text: 'Direct contact with Javier, a registered estate agent (API), throughout the process.' },
       { title: 'Local market knowledge', text: 'A sale price based on location, size, finishes, age and the latest comparable sales.' },
