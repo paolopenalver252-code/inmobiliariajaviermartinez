@@ -1,6 +1,7 @@
 import { lazy, Suspense, type ReactNode } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Route, Routes, useLocation } from 'react-router-dom';
 import { Layout } from './components/layout/Layout';
+import { PageErrorBoundary } from './components/layout/PageErrorBoundary';
 import HomePage from './pages/HomePage';
 
 const CatalogPage = lazy(() => import('./pages/CatalogPage'));
@@ -17,7 +18,12 @@ const IntegrationPage = lazy(() => import('./pages/IntegrationPage'));
 const PersonalShopperPage = lazy(() => import('./pages/PersonalShopperPage'));
 
 function Page({ children }: { children: ReactNode }) {
-  return <Suspense fallback={<div className="min-h-[80svh]" aria-busy="true" />}>{children}</Suspense>;
+  const { pathname } = useLocation();
+  return (
+    <PageErrorBoundary resetKey={pathname}>
+      <Suspense fallback={<div className="min-h-[80svh]" aria-busy="true" />}>{children}</Suspense>
+    </PageErrorBoundary>
+  );
 }
 
 /** Rutas con URLs descriptivas en español */

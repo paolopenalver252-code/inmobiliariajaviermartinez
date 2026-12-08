@@ -16,8 +16,12 @@ const STORAGE_KEY = 'jm-idioma';
 
 function initialLang(): Lang {
   if (typeof window === 'undefined') return 'es';
-  const saved = window.localStorage.getItem(STORAGE_KEY);
-  return saved === 'en' ? 'en' : 'es';
+  try {
+    return window.localStorage.getItem(STORAGE_KEY) === 'en' ? 'en' : 'es';
+  } catch {
+    // Almacenamiento bloqueado (modo privado estricto, iframe de terceros…): sin esto la web se quedaba en blanco
+    return 'es';
+  }
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {

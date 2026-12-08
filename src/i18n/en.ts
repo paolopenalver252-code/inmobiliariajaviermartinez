@@ -576,6 +576,7 @@ export const en: Dict = {
     promptFilters: 'Your filters will be carried over to the request.',
   },
   notFound: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.', cta: 'Back to home' },
+  loadError: { title: 'The page could not be loaded', text: 'A new version of the site may have been published, or the connection may have failed.', cta: 'Reload the page' },
   seo: {
     home: 'Javier Marín Inmobiliaria · Flats and houses for sale and rent in Cáceres',
     homeDesc: 'Javier Marín, licensed estate agent in Cáceres since 2000. Flats and houses for sale and rent, home valuations and property personal shopper.',

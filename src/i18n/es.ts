@@ -580,6 +580,7 @@ export const es = {
     promptFilters: 'Tus filtros se trasladarán a la solicitud.',
   },
   notFound: { title: 'Página no encontrada', text: 'La página que buscas no existe o se ha movido.', cta: 'Volver al inicio' },
+  loadError: { title: 'No se pudo cargar la página', text: 'Puede que se haya publicado una versión nueva de la web o que haya fallado la conexión.', cta: 'Recargar la página' },
   seo: {
     home: 'Javier Marín Inmobiliaria · Pisos y casas en venta y alquiler en Cáceres',
     homeDesc: 'Javier Marín, Agente de la Propiedad Inmobiliaria en Cáceres desde el año 2000. Pisos y casas en venta y alquiler, valoración de viviendas y personal shopper inmobiliario.',
